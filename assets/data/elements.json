@@ -2,7 +2,7 @@
   {
     "number": 1,
     "symbol": "H",
-    "name": "Hidrógeno",
+    "name": "Hydrogen",
     "group": 1,
     "period": 1,
     "block": "s",
@@ -14,13 +14,13 @@
     "boiling_point": 20.271,
     "density": 0.00008988,
     "electron_configuration": "1s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Hydrogen"
+    "density_unit": "g/cm³"
+ 
   },
   {
     "number": 2,
     "symbol": "He",
-    "name": "Helio",
+    "name": "Helium",
     "group": 18,
     "period": 1,
     "block": "p",
@@ -32,13 +32,12 @@
     "boiling_point": 4.222,
     "density": 0.0001786,
     "electron_configuration": "1s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Helium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 3,
     "symbol": "Li",
-    "name": "Litio",
+    "name": "Lithium",
     "group": 1,
     "period": 2,
     "block": "s",
@@ -50,13 +49,12 @@
     "boiling_point": 1603,
     "density": 0.534,
     "electron_configuration": "[He] 2s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Lithium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 4,
     "symbol": "Be",
-    "name": "Berilio",
+    "name": "Beryllium",
     "group": 2,
     "period": 2,
     "block": "s",
@@ -68,13 +66,12 @@
     "boiling_point": 2742,
     "density": 1.85,
     "electron_configuration": "[He] 2s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Beryllium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 5,
     "symbol": "B",
-    "name": "Boro",
+    "name": "Boron",
     "group": 13,
     "period": 2,
     "block": "p",
@@ -86,13 +83,12 @@
     "boiling_point": 4200,
     "density": 2.08,
     "electron_configuration": "[He] 2s2 2p1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Boron"
+    "density_unit": "g/cm³"
   },
   {
     "number": 6,
     "symbol": "C",
-    "name": "Carbono",
+    "name": "Carbon",
     "group": 14,
     "period": 2,
     "block": "p",
@@ -104,13 +100,12 @@
     "boiling_point": 3915,
     "density": 1.821,
     "electron_configuration": "[He] 2s2 2p2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Carbon"
+    "density_unit": "g/cm³"
   },
   {
     "number": 7,
     "symbol": "N",
-    "name": "Nitrógeno",
+    "name": "Nitrogen",
     "group": 15,
     "period": 2,
     "block": "p",
@@ -122,13 +117,12 @@
     "boiling_point": 77.355,
     "density": 0.001251,
     "electron_configuration": "[He] 2s2 2p3",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Nitrogen"
+    "density_unit": "g/cm³"
   },
   {
     "number": 8,
     "symbol": "O",
-    "name": "Oxígeno",
+    "name": "Oxygen",
     "group": 16,
     "period": 2,
     "block": "p",
@@ -140,13 +134,12 @@
     "boiling_point": 90.188,
     "density": 0.001429,
     "electron_configuration": "[He] 2s2 2p4",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Oxygen"
+    "density_unit": "g/cm³"
   },
   {
     "number": 9,
     "symbol": "F",
-    "name": "Flúor",
+    "name": "Fluorine",
     "group": 17,
     "period": 2,
     "block": "p",
@@ -158,13 +151,12 @@
     "boiling_point": 85.03,
     "density": 0.001696,
     "electron_configuration": "[He] 2s2 2p5",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Fluorine"
+    "density_unit": "g/cm³"
   },
   {
     "number": 10,
     "symbol": "Ne",
-    "name": "Neón",
+    "name": "Neon",
     "group": 18,
     "period": 2,
     "block": "p",
@@ -176,13 +168,12 @@
     "boiling_point": 27.104,
     "density": 0.0009002,
     "electron_configuration": "[He] 2s2 2p6",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Neon"
+    "density_unit": "g/cm³"
   },
   {
     "number": 11,
     "symbol": "Na",
-    "name": "Sodio",
+    "name": "Sodium",
     "group": 1,
     "period": 3,
     "block": "s",
@@ -194,13 +185,12 @@
     "boiling_point": 1156.09,
     "density": 0.968,
     "electron_configuration": "[Ne] 3s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Sodium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 12,
     "symbol": "Mg",
-    "name": "Magnesio",
+    "name": "Magnesium",
     "group": 2,
     "period": 3,
     "block": "s",
@@ -212,13 +202,12 @@
     "boiling_point": 1363,
     "density": 1.738,
     "electron_configuration": "[Ne] 3s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Magnesium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 13,
     "symbol": "Al",
-    "name": "Aluminio",
+    "name": "Aluminium",
     "group": 13,
     "period": 3,
     "block": "p",
@@ -230,13 +219,12 @@
     "boiling_point": 2743,
     "density": 2.7,
     "electron_configuration": "[Ne] 3s2 3p1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Aluminium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 14,
     "symbol": "Si",
-    "name": "Silicio",
+    "name": "Silicon",
     "group": 14,
     "period": 3,
     "block": "p",
@@ -248,13 +236,12 @@
     "boiling_point": 3538,
     "density": 2.329,
     "electron_configuration": "[Ne] 3s2 3p2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Silicon"
+    "density_unit": "g/cm³"
   },
   {
     "number": 15,
     "symbol": "P",
-    "name": "Fósforo",
+    "name": "Phosphorus",
     "group": 15,
     "period": 3,
     "block": "p",
@@ -266,13 +253,12 @@
     "boiling_point": 553.7,
     "density": 1.823,
     "electron_configuration": "[Ne] 3s2 3p3",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Phosphorus"
+    "density_unit": "g/cm³"
   },
   {
     "number": 16,
     "symbol": "S",
-    "name": "Azufre",
+    "name": "Sulfur",
     "group": 16,
     "period": 3,
     "block": "p",
@@ -284,13 +270,12 @@
     "boiling_point": 717.8,
     "density": 2.07,
     "electron_configuration": "[Ne] 3s2 3p4",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Sulfur"
+    "density_unit": "g/cm³"
   },
   {
     "number": 17,
     "symbol": "Cl",
-    "name": "Cloro",
+    "name": "Chlorine",
     "group": 17,
     "period": 3,
     "block": "p",
@@ -302,13 +287,12 @@
     "boiling_point": 239.11,
     "density": 0.0032,
     "electron_configuration": "[Ne] 3s2 3p5",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Chlorine"
+    "density_unit": "g/cm³"
   },
   {
     "number": 18,
     "symbol": "Ar",
-    "name": "Argón",
+    "name": "Argon",
     "group": 18,
     "period": 3,
     "block": "p",
@@ -320,13 +304,12 @@
     "boiling_point": 87.302,
     "density": 0.001784,
     "electron_configuration": "[Ne] 3s2 3p6",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Argon"
+    "density_unit": "g/cm³"
   },
   {
     "number": 19,
     "symbol": "K",
-    "name": "Potasio",
+    "name": "Potassium",
     "group": 1,
     "period": 4,
     "block": "s",
@@ -338,13 +321,12 @@
     "boiling_point": 1032,
     "density": 0.862,
     "electron_configuration": "[Ar] 4s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Potassium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 20,
     "symbol": "Ca",
-    "name": "Calcio",
+    "name": "Calcium",
     "group": 2,
     "period": 4,
     "block": "s",
@@ -356,13 +338,12 @@
     "boiling_point": 1757,
     "density": 1.55,
     "electron_configuration": "[Ar] 4s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Calcium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 21,
     "symbol": "Sc",
-    "name": "Escandio",
+    "name": "Scandium",
     "group": 3,
     "period": 4,
     "block": "d",
@@ -374,13 +355,12 @@
     "boiling_point": 3109,
     "density": 2.985,
     "electron_configuration": "[Ar] 3d1 4s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Scandium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 22,
     "symbol": "Ti",
-    "name": "Titanio",
+    "name": "Titanium",
     "group": 4,
     "period": 4,
     "block": "d",
@@ -392,13 +372,12 @@
     "boiling_point": 3560,
     "density": 4.506,
     "electron_configuration": "[Ar] 3d2 4s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Titanium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 23,
     "symbol": "V",
-    "name": "Vanadio",
+    "name": "Vanadium",
     "group": 5,
     "period": 4,
     "block": "d",
@@ -410,13 +389,12 @@
     "boiling_point": 3680,
     "density": 6,
     "electron_configuration": "[Ar] 3d3 4s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Vanadium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 24,
     "symbol": "Cr",
-    "name": "Cromo",
+    "name": "Chromium",
     "group": 6,
     "period": 4,
     "block": "d",
@@ -428,13 +406,12 @@
     "boiling_point": 2944,
     "density": 7.19,
     "electron_configuration": "[Ar] 3d5 4s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Chromium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 25,
     "symbol": "Mn",
-    "name": "Manganeso",
+    "name": "Manganese",
     "group": 7,
     "period": 4,
     "block": "d",
@@ -446,13 +423,12 @@
     "boiling_point": 2334,
     "density": 7.21,
     "electron_configuration": "[Ar] 3d5 4s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Manganese"
+    "density_unit": "g/cm³"
   },
   {
     "number": 26,
     "symbol": "Fe",
-    "name": "Hierro",
+    "name": "Iron",
     "group": 8,
     "period": 4,
     "block": "d",
@@ -464,13 +440,12 @@
     "boiling_point": 3134,
     "density": 7.874,
     "electron_configuration": "[Ar] 3d6 4s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Iron"
+    "density_unit": "g/cm³"
   },
   {
     "number": 27,
     "symbol": "Co",
-    "name": "Cobalto",
+    "name": "Cobalt",
     "group": 9,
     "period": 4,
     "block": "d",
@@ -482,13 +457,12 @@
     "boiling_point": 3200,
     "density": 8.9,
     "electron_configuration": "[Ar] 3d7 4s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Cobalt"
+    "density_unit": "g/cm³"
   },
   {
     "number": 28,
     "symbol": "Ni",
-    "name": "Níquel",
+    "name": "Nickel",
     "group": 10,
     "period": 4,
     "block": "d",
@@ -500,13 +474,12 @@
     "boiling_point": 3003,
     "density": 8.908,
     "electron_configuration": "[Ar] 3d8 4s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Nickel"
+    "density_unit": "g/cm³"
   },
   {
     "number": 29,
     "symbol": "Cu",
-    "name": "Cobre",
+    "name": "Copper",
     "group": 11,
     "period": 4,
     "block": "d",
@@ -518,8 +491,7 @@
     "boiling_point": 2835,
     "density": 8.96,
     "electron_configuration": "[Ar] 3d10 4s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Copper"
+    "density_unit": "g/cm³"
   },
   {
     "number": 30,
@@ -536,13 +508,12 @@
     "boiling_point": 1180,
     "density": 7.14,
     "electron_configuration": "[Ar] 3d10 4s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Zinc"
+    "density_unit": "g/cm³"
   },
   {
     "number": 31,
     "symbol": "Ga",
-    "name": "Galio",
+    "name": "Gallium",
     "group": 13,
     "period": 4,
     "block": "p",
@@ -554,13 +525,12 @@
     "boiling_point": 2673,
     "density": 5.91,
     "electron_configuration": "[Ar] 3d10 4s2 4p1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Gallium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 32,
     "symbol": "Ge",
-    "name": "Germanio",
+    "name": "Germanium",
     "group": 14,
     "period": 4,
     "block": "p",
@@ -572,13 +542,12 @@
     "boiling_point": 3106,
     "density": 5.323,
     "electron_configuration": "[Ar] 3d10 4s2 4p2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Germanium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 33,
     "symbol": "As",
-    "name": "Arsénico",
+    "name": "Arsenic",
     "group": 15,
     "period": 4,
     "block": "p",
@@ -590,13 +559,12 @@
     "boiling_point": 887,
     "density": 5.727,
     "electron_configuration": "[Ar] 3d10 4s2 4p3",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Arsenic"
+    "density_unit": "g/cm³"
   },
   {
     "number": 34,
     "symbol": "Se",
-    "name": "Selenio",
+    "name": "Selenium",
     "group": 16,
     "period": 4,
     "block": "p",
@@ -608,31 +576,29 @@
     "boiling_point": 958,
     "density": 4.81,
     "electron_configuration": "[Ar] 3d10 4s2 4p4",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Selenium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 35,
     "symbol": "Br",
-    "name": "Bromo",
+    "name": "Bromine",
     "group": 17,
     "period": 4,
     "block": "p",
     "category": "Not metal",
     "atomic_mass": 79.904,
-    "phase": "Líquido",
+    "phase": "Liquid",
     "electronegativity": 2.96,
     "melting_point": 265.8,
     "boiling_point": 332,
     "density": 3.1028,
     "electron_configuration": "[Ar] 3d10 4s2 4p5",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Bromine"
+    "density_unit": "g/cm³"
   },
   {
     "number": 36,
     "symbol": "Kr",
-    "name": "Kriptón",
+    "name": "Krypton",
     "group": 18,
     "period": 4,
     "block": "p",
@@ -644,13 +610,12 @@
     "boiling_point": 119.93,
     "density": 0.003749,
     "electron_configuration": "[Ar] 3d10 4s2 4p6",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Krypton"
+    "density_unit": "g/cm³"
   },
   {
     "number": 37,
     "symbol": "Rb",
-    "name": "Rubidio",
+    "name": "Rubidium",
     "group": 1,
     "period": 5,
     "block": "s",
@@ -662,13 +627,12 @@
     "boiling_point": 961,
     "density": 1.532,
     "electron_configuration": "[Kr] 5s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Rubidium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 38,
     "symbol": "Sr",
-    "name": "Estroncio",
+    "name": "Strontium",
     "group": 2,
     "period": 5,
     "block": "s",
@@ -680,13 +644,12 @@
     "boiling_point": 1650,
     "density": 2.64,
     "electron_configuration": "[Kr] 5s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Strontium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 39,
     "symbol": "Y",
-    "name": "Itrio",
+    "name": "Yttrium",
     "group": 3,
     "period": 5,
     "block": "d",
@@ -698,13 +661,12 @@
     "boiling_point": 3203,
     "density": 4.472,
     "electron_configuration": "[Kr] 4d1 5s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Yttrium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 40,
     "symbol": "Zr",
-    "name": "Circonio",
+    "name": "Zirconium",
     "group": 4,
     "period": 5,
     "block": "d",
@@ -716,13 +678,12 @@
     "boiling_point": 4650,
     "density": 6.52,
     "electron_configuration": "[Kr] 4d2 5s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Zirconium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 41,
     "symbol": "Nb",
-    "name": "Niobio",
+    "name": "Niobium",
     "group": 5,
     "period": 5,
     "block": "d",
@@ -734,13 +695,12 @@
     "boiling_point": 5017,
     "density": 8.57,
     "electron_configuration": "[Kr] 4d4 5s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Niobium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 42,
     "symbol": "Mo",
-    "name": "Molibdeno",
+    "name": "Molybdenum",
     "group": 6,
     "period": 5,
     "block": "d",
@@ -752,13 +712,12 @@
     "boiling_point": 4912,
     "density": 10.28,
     "electron_configuration": "[Kr] 4d5 5s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Molybdenum"
+    "density_unit": "g/cm³"
   },
   {
     "number": 43,
     "symbol": "Tc",
-    "name": "Tecnecio",
+    "name": "Technectium",
     "group": 7,
     "period": 5,
     "block": "d",
@@ -770,13 +729,12 @@
     "boiling_point": 4538,
     "density": 11,
     "electron_configuration": "[Kr] 4d5 5s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Technetium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 44,
     "symbol": "Ru",
-    "name": "Rutenio",
+    "name": "Ruthenium",
     "group": 8,
     "period": 5,
     "block": "d",
@@ -788,13 +746,12 @@
     "boiling_point": 4423,
     "density": 12.45,
     "electron_configuration": "[Kr] 4d7 5s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Ruthenium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 45,
     "symbol": "Rh",
-    "name": "Rodio",
+    "name": "Rhodium",
     "group": 9,
     "period": 5,
     "block": "d",
@@ -806,13 +763,12 @@
     "boiling_point": 3968,
     "density": 12.41,
     "electron_configuration": "[Kr] 4d8 5s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Rhodium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 46,
     "symbol": "Pd",
-    "name": "Paladio",
+    "name": "Palladium",
     "group": 10,
     "period": 5,
     "block": "d",
@@ -824,13 +780,12 @@
     "boiling_point": 3236,
     "density": 12.023,
     "electron_configuration": "[Kr] 4d10",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Palladium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 47,
     "symbol": "Ag",
-    "name": "Plata",
+    "name": "Silver",
     "group": 11,
     "period": 5,
     "block": "d",
@@ -842,13 +797,12 @@
     "boiling_point": 2435,
     "density": 10.49,
     "electron_configuration": "[Kr] 4d10 5s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Silver"
+    "density_unit": "g/cm³"
   },
   {
     "number": 48,
     "symbol": "Cd",
-    "name": "Cadmio",
+    "name": "Cadmium",
     "group": 12,
     "period": 5,
     "block": "d",
@@ -860,13 +814,12 @@
     "boiling_point": 1040,
     "density": 8.65,
     "electron_configuration": "[Kr] 4d10 5s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Cadmium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 49,
     "symbol": "In",
-    "name": "Indio",
+    "name": "Indium",
     "group": 13,
     "period": 5,
     "block": "p",
@@ -878,13 +831,12 @@
     "boiling_point": 2345,
     "density": 7.31,
     "electron_configuration": "[Kr] 4d10 5s2 5p1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Indium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 50,
     "symbol": "Sn",
-    "name": "Estaño",
+    "name": "Tin",
     "group": 14,
     "period": 5,
     "block": "p",
@@ -896,13 +848,12 @@
     "boiling_point": 2875,
     "density": 7.365,
     "electron_configuration": "[Kr] 4d10 5s2 5p2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Tin"
+    "density_unit": "g/cm³"
   },
   {
     "number": 51,
     "symbol": "Sb",
-    "name": "Antimonio",
+    "name": "Antimony",
     "group": 15,
     "period": 5,
     "block": "p",
@@ -914,13 +865,12 @@
     "boiling_point": 1908,
     "density": 6.697,
     "electron_configuration": "[Kr] 4d10 5s2 5p3",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Antimony"
+    "density_unit": "g/cm³"
   },
   {
     "number": 52,
     "symbol": "Te",
-    "name": "Telurio",
+    "name": "Tellurium",
     "group": 16,
     "period": 5,
     "block": "p",
@@ -932,13 +882,12 @@
     "boiling_point": 1261,
     "density": 6.24,
     "electron_configuration": "[Kr] 4d10 5s2 5p4",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Tellurium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 53,
     "symbol": "I",
-    "name": "Yodo",
+    "name": "Iodine",
     "group": 17,
     "period": 5,
     "block": "p",
@@ -950,13 +899,12 @@
     "boiling_point": 457.4,
     "density": 4.933,
     "electron_configuration": "[Kr] 4d10 5s2 5p5",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Iodine"
+    "density_unit": "g/cm³"
   },
   {
     "number": 54,
     "symbol": "Xe",
-    "name": "Xenón",
+    "name": "Xenon",
     "group": 18,
     "period": 5,
     "block": "p",
@@ -968,13 +916,12 @@
     "boiling_point": 165.051,
     "density": 0.005894,
     "electron_configuration": "[Kr] 4d10 5s2 5p6",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Xenon"
+    "density_unit": "g/cm³"
   },
   {
     "number": 55,
     "symbol": "Cs",
-    "name": "Cesio",
+    "name": "Caesium",
     "group": 1,
     "period": 6,
     "block": "s",
@@ -986,13 +933,12 @@
     "boiling_point": 944,
     "density": 1.93,
     "electron_configuration": "[Xe] 6s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Cesium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 56,
     "symbol": "Ba",
-    "name": "Bario",
+    "name": "Barium",
     "group": 2,
     "period": 6,
     "block": "s",
@@ -1004,17 +950,16 @@
     "boiling_point": 2118,
     "density": 3.51,
     "electron_configuration": "[Xe] 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Barium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 57,
     "symbol": "La",
-    "name": "Lantano",
+    "name": "Lanthanum",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 138.905477,
     "phase": "Solid",
     "electronegativity": 1.1,
@@ -1022,17 +967,16 @@
     "boiling_point": 3737,
     "density": 6.162,
     "electron_configuration": "[Xe] 5d1 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Lanthanum"
+    "density_unit": "g/cm³"
   },
   {
     "number": 58,
     "symbol": "Ce",
-    "name": "Cerio",
+    "name": "Cerium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 140.1161,
     "phase": "Solid",
     "electronegativity": 1.12,
@@ -1040,17 +984,16 @@
     "boiling_point": 3716,
     "density": 6.77,
     "electron_configuration": "[Xe] 4f1 5d1 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Cerium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 59,
     "symbol": "Pr",
-    "name": "Praseodimio",
+    "name": "Praseodymium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 140.907662,
     "phase": "Solid",
     "electronegativity": 1.13,
@@ -1058,17 +1001,16 @@
     "boiling_point": 3403,
     "density": 6.77,
     "electron_configuration": "[Xe] 4f3 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Praseodymium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 60,
     "symbol": "Nd",
-    "name": "Neodimio",
+    "name": "Neodymium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 144.2423,
     "phase": "Solid",
     "electronegativity": 1.14,
@@ -1076,17 +1018,16 @@
     "boiling_point": 3347,
     "density": 7.01,
     "electron_configuration": "[Xe] 4f4 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Neodymium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 61,
     "symbol": "Pm",
-    "name": "Prometio",
+    "name": "Promethium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 145,
     "phase": "Solid",
     "electronegativity": 1.13,
@@ -1094,17 +1035,16 @@
     "boiling_point": 3273,
     "density": 7.26,
     "electron_configuration": "[Xe] 4f5 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Promethium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 62,
     "symbol": "Sm",
-    "name": "Samario",
+    "name": "Samarium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 150.362,
     "phase": "Solid",
     "electronegativity": 1.17,
@@ -1112,17 +1052,16 @@
     "boiling_point": 2173,
     "density": 7.52,
     "electron_configuration": "[Xe] 4f6 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Samarium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 63,
     "symbol": "Eu",
-    "name": "Europio",
+    "name": "Europium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 151.9641,
     "phase": "Solid",
     "electronegativity": 1.2,
@@ -1130,17 +1069,16 @@
     "boiling_point": 1802,
     "density": 5.264,
     "electron_configuration": "[Xe] 4f7 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Europium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 64,
     "symbol": "Gd",
-    "name": "Gadolinio",
+    "name": "Gadolinium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 157.253,
     "phase": "Solid",
     "electronegativity": 1.2,
@@ -1148,17 +1086,16 @@
     "boiling_point": 3273,
     "density": 7.9,
     "electron_configuration": "[Xe] 4f7 5d1 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Gadolinium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 65,
     "symbol": "Tb",
-    "name": "Terbio",
+    "name": "Terbium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 158.925352,
     "phase": "Solid",
     "electronegativity": 1.1,
@@ -1166,17 +1103,16 @@
     "boiling_point": 3396,
     "density": 8.23,
     "electron_configuration": "[Xe] 4f9 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Terbium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 66,
     "symbol": "Dy",
-    "name": "Disprosio",
+    "name": "Dysprosium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 162.5001,
     "phase": "Solid",
     "electronegativity": 1.22,
@@ -1184,17 +1120,16 @@
     "boiling_point": 2840,
     "density": 8.54,
     "electron_configuration": "[Xe] 4f10 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Dysprosium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 67,
     "symbol": "Ho",
-    "name": "Holmio",
+    "name": "Homium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 164.930332,
     "phase": "Solid",
     "electronegativity": 1.23,
@@ -1202,17 +1137,16 @@
     "boiling_point": 2873,
     "density": 8.79,
     "electron_configuration": "[Xe] 4f11 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Holmium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 68,
     "symbol": "Er",
-    "name": "Erbio",
+    "name": "Erbium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 167.2593,
     "phase": "Solid",
     "electronegativity": 1.24,
@@ -1220,17 +1154,16 @@
     "boiling_point": 3141,
     "density": 9.066,
     "electron_configuration": "[Xe] 4f12 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Erbium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 69,
     "symbol": "Tm",
-    "name": "Tulio",
+    "name": "Thulium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 168.934222,
     "phase": "Solid",
     "electronegativity": 1.25,
@@ -1238,17 +1171,16 @@
     "boiling_point": 2223,
     "density": 9.32,
     "electron_configuration": "[Xe] 4f13 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Thulium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 70,
     "symbol": "Yb",
-    "name": "Iterbio",
+    "name": "Ytterbium",
     "group": 3,
     "period": 6,
     "block": "f",
-    "category": "Lantánido",
+    "category": "Lanthanide",
     "atomic_mass": 173.0451,
     "phase": "Solid",
     "electronegativity": 1.1,
@@ -1256,13 +1188,12 @@
     "boiling_point": 1469,
     "density": 6.9,
     "electron_configuration": "[Xe] 4f14 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Ytterbium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 71,
     "symbol": "Lu",
-    "name": "Lutecio",
+    "name": "Lutetium",
     "group": 3,
     "period": 6,
     "block": "d",
@@ -1274,13 +1205,12 @@
     "boiling_point": 3675,
     "density": 9.841,
     "electron_configuration": "[Xe] 4f14 5d1 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Lutetium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 72,
     "symbol": "Hf",
-    "name": "Hafnio",
+    "name": "Hafnium",
     "group": 4,
     "period": 6,
     "block": "d",
@@ -1292,13 +1222,12 @@
     "boiling_point": 4876,
     "density": 13.31,
     "electron_configuration": "[Xe] 4f14 5d2 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Hafnium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 73,
     "symbol": "Ta",
-    "name": "Tántalo",
+    "name": "Tantalum",
     "group": 5,
     "period": 6,
     "block": "d",
@@ -1310,13 +1239,12 @@
     "boiling_point": 5731,
     "density": 16.69,
     "electron_configuration": "[Xe] 4f14 5d3 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Tantalum"
+    "density_unit": "g/cm³"
   },
   {
     "number": 74,
     "symbol": "W",
-    "name": "Wolframio",
+    "name": "Tungsten",
     "group": 6,
     "period": 6,
     "block": "d",
@@ -1328,13 +1256,12 @@
     "boiling_point": 6203,
     "density": 19.25,
     "electron_configuration": "[Xe] 4f14 5d4 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Tungsten"
+    "density_unit": "g/cm³"
   },
   {
     "number": 75,
     "symbol": "Re",
-    "name": "Renio",
+    "name": "Rhenium",
     "group": 7,
     "period": 6,
     "block": "d",
@@ -1346,13 +1273,12 @@
     "boiling_point": 5869,
     "density": 21.02,
     "electron_configuration": "[Xe] 4f14 5d5 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Rhenium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 76,
     "symbol": "Os",
-    "name": "Osmio",
+    "name": "Osmium",
     "group": 8,
     "period": 6,
     "block": "d",
@@ -1364,13 +1290,12 @@
     "boiling_point": 5285,
     "density": 22.59,
     "electron_configuration": "[Xe] 4f14 5d6 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Osmium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 77,
     "symbol": "Ir",
-    "name": "Iridio",
+    "name": "Iridium",
     "group": 9,
     "period": 6,
     "block": "d",
@@ -1382,13 +1307,12 @@
     "boiling_point": 4403,
     "density": 22.56,
     "electron_configuration": "[Xe] 4f14 5d7 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Iridium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 78,
     "symbol": "Pt",
-    "name": "Platino",
+    "name": "Platinum",
     "group": 10,
     "period": 6,
     "block": "d",
@@ -1400,13 +1324,12 @@
     "boiling_point": 4098,
     "density": 21.45,
     "electron_configuration": "[Xe] 4f14 5d9 6s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Platinum"
+    "density_unit": "g/cm³"
   },
   {
     "number": 79,
     "symbol": "Au",
-    "name": "Oro",
+    "name": "Gold",
     "group": 11,
     "period": 6,
     "block": "d",
@@ -1418,31 +1341,29 @@
     "boiling_point": 3243,
     "density": 19.3,
     "electron_configuration": "[Xe] 4f14 5d10 6s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Gold"
+    "density_unit": "g/cm³"
   },
   {
     "number": 80,
     "symbol": "Hg",
-    "name": "Mercurio",
+    "name": "Mercury",
     "group": 12,
     "period": 6,
     "block": "d",
     "category": "Transition",
     "atomic_mass": 200.5923,
-    "phase": "Líquido",
+    "phase": "Liquid",
     "electronegativity": 2,
     "melting_point": 234.321,
     "boiling_point": 629.88,
     "density": 13.534,
     "electron_configuration": "[Xe] 4f14 5d10 6s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Mercury (Element)"
+    "density_unit": "g/cm³"
   },
   {
     "number": 81,
     "symbol": "Tl",
-    "name": "Talio",
+    "name": "Thalium",
     "group": 13,
     "period": 6,
     "block": "p",
@@ -1454,13 +1375,12 @@
     "boiling_point": 1746,
     "density": 11.85,
     "electron_configuration": "[Xe] 4f14 5d10 6s2 6p1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Thallium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 82,
     "symbol": "Pb",
-    "name": "Plomo",
+    "name": "Lead",
     "group": 14,
     "period": 6,
     "block": "p",
@@ -1472,13 +1392,12 @@
     "boiling_point": 2022,
     "density": 11.34,
     "electron_configuration": "[Xe] 4f14 5d10 6s2 6p2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Lead_(element)"
+    "density_unit": "g/cm³"
   },
   {
     "number": 83,
     "symbol": "Bi",
-    "name": "Bismuto",
+    "name": "Bismuth",
     "group": 15,
     "period": 6,
     "block": "p",
@@ -1490,13 +1409,12 @@
     "boiling_point": 1837,
     "density": 9.78,
     "electron_configuration": "[Xe] 4f14 5d10 6s2 6p3",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Bismuth"
+    "density_unit": "g/cm³"
   },
   {
     "number": 84,
     "symbol": "Po",
-    "name": "Polonio",
+    "name": "Polonium",
     "group": 16,
     "period": 6,
     "block": "p",
@@ -1508,13 +1426,12 @@
     "boiling_point": 1235,
     "density": 9.196,
     "electron_configuration": "[Xe] 4f14 5d10 6s2 6p4",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Polonium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 85,
     "symbol": "At",
-    "name": "Astato",
+    "name": "Astatine",
     "group": 17,
     "period": 6,
     "block": "p",
@@ -1526,13 +1443,12 @@
     "boiling_point": 610,
     "density": 6.35,
     "electron_configuration": "[Xe] 4f14 5d10 6s2 6p5",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Astatine"
+    "density_unit": "g/cm³"
   },
   {
     "number": 86,
     "symbol": "Rn",
-    "name": "Radón",
+    "name": "Radon",
     "group": 18,
     "period": 6,
     "block": "p",
@@ -1544,13 +1460,12 @@
     "boiling_point": 211.5,
     "density": 0.00973,
     "electron_configuration": "[Xe] 4f14 5d10 6s2 6p6",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Radon"
+    "density_unit": "g/cm³"
   },
   {
     "number": 87,
     "symbol": "Fr",
-    "name": "Francio",
+    "name": "Francium",
     "group": 1,
     "period": 7,
     "block": "s",
@@ -1562,13 +1477,12 @@
     "boiling_point": 950,
     "density": 1.87,
     "electron_configuration": "[Rn] 7s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Francium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 88,
     "symbol": "Ra",
-    "name": "Radio",
+    "name": "Radium",
     "group": 2,
     "period": 7,
     "block": "s",
@@ -1580,13 +1494,12 @@
     "boiling_point": 2010,
     "density": 5.5,
     "electron_configuration": "[Rn] 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Radium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 89,
     "symbol": "Ac",
-    "name": "Actinio",
+    "name": "Actinium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1598,13 +1511,12 @@
     "boiling_point": 3500,
     "density": 10,
     "electron_configuration": "[Rn] 6d1 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Actinium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 90,
     "symbol": "Th",
-    "name": "Torio",
+    "name": "Thorium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1616,13 +1528,12 @@
     "boiling_point": 5061,
     "density": 11.724,
     "electron_configuration": "[Rn] 6d2 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Thorium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 91,
     "symbol": "Pa",
-    "name": "Protactinio",
+    "name": "Protactinium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1634,13 +1545,12 @@
     "boiling_point": 4300,
     "density": 15.37,
     "electron_configuration": "[Rn] 5f2 6d1 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Protactinium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 92,
     "symbol": "U",
-    "name": "Uranio",
+    "name": "Uranium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1652,13 +1562,12 @@
     "boiling_point": 4404,
     "density": 19.1,
     "electron_configuration": "[Rn] 5f3 6d1 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Uranium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 93,
     "symbol": "Np",
-    "name": "Neptunio",
+    "name": "Neptunium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1670,13 +1579,12 @@
     "boiling_point": 4447,
     "density": 20.45,
     "electron_configuration": "[Rn] 5f4 6d1 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Neptunium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 94,
     "symbol": "Pu",
-    "name": "Plutonio",
+    "name": "Plutonium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1688,13 +1596,12 @@
     "boiling_point": 3505,
     "density": 19.816,
     "electron_configuration": "[Rn] 5f6 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Plutonium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 95,
     "symbol": "Am",
-    "name": "Americio",
+    "name": "Americium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1706,13 +1613,12 @@
     "boiling_point": 2880,
     "density": 12,
     "electron_configuration": "[Rn] 5f7 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Americium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 96,
     "symbol": "Cm",
-    "name": "Curio",
+    "name": "Curium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1724,13 +1630,12 @@
     "boiling_point": 3383,
     "density": 13.51,
     "electron_configuration": "[Rn] 5f7 6d1 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Curium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 97,
     "symbol": "Bk",
-    "name": "Berkelio",
+    "name": "Berkelium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1742,13 +1647,12 @@
     "boiling_point": 2900,
     "density": 14.78,
     "electron_configuration": "[Rn] 5f9 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Berkelium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 98,
     "symbol": "Cf",
-    "name": "Californio",
+    "name": "Californium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1760,13 +1664,12 @@
     "boiling_point": 1743,
     "density": 15.1,
     "electron_configuration": "[Rn] 5f10 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Californium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 99,
     "symbol": "Es",
-    "name": "Einstenio",
+    "name": "Einsteinium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1778,13 +1681,12 @@
     "boiling_point": 1269,
     "density": 8.84,
     "electron_configuration": "[Rn] 5f11 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Einsteinium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 100,
     "symbol": "Fm",
-    "name": "Fermio",
+    "name": "Fermium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1796,13 +1698,12 @@
     "boiling_point": null,
     "density": null,
     "electron_configuration": "[Rn] 5f12 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Fermium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 101,
     "symbol": "Md",
-    "name": "Mendelevio",
+    "name": "Mendelevium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1814,13 +1715,12 @@
     "boiling_point": null,
     "density": null,
     "electron_configuration": "[Rn] 5f13 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Mendelevium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 102,
     "symbol": "No",
-    "name": "Nobelio",
+    "name": "Nobelium",
     "group": 3,
     "period": 7,
     "block": "f",
@@ -1832,13 +1732,12 @@
     "boiling_point": null,
     "density": null,
     "electron_configuration": "[Rn] 5f14 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Nobelium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 103,
     "symbol": "Lr",
-    "name": "Lawrencio",
+    "name": "Lawrencium",
     "group": 3,
     "period": 7,
     "block": "d",
@@ -1850,13 +1749,12 @@
     "boiling_point": null,
     "density": null,
     "electron_configuration": "[Rn] 5f14 7s2 7p1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Lawrencium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 104,
     "symbol": "Rf",
-    "name": "Rutherfordio",
+    "name": "Rutherfordium",
     "group": 4,
     "period": 7,
     "block": "d",
@@ -1868,13 +1766,12 @@
     "boiling_point": 5800,
     "density": 23.2,
     "electron_configuration": "[Rn] 5f14 6d2 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Rutherfordium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 105,
     "symbol": "Db",
-    "name": "Dubnio",
+    "name": "Dubnium",
     "group": 5,
     "period": 7,
     "block": "d",
@@ -1886,13 +1783,12 @@
     "boiling_point": null,
     "density": 29.3,
     "electron_configuration": "*[Rn] 5f14 6d3 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Dubnium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 106,
     "symbol": "Sg",
-    "name": "Seaborgio",
+    "name": "Seaborgium",
     "group": 6,
     "period": 7,
     "block": "d",
@@ -1904,8 +1800,7 @@
     "boiling_point": null,
     "density": 35,
     "electron_configuration": "*[Rn] 5f14 6d4 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Seaborgium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 107,
@@ -1922,13 +1817,12 @@
     "boiling_point": null,
     "density": 37.1,
     "electron_configuration": "*[Rn] 5f14 6d5 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Bohrium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 108,
     "symbol": "Hs",
-    "name": "Hassio",
+    "name": "Hassium",
     "group": 8,
     "period": 7,
     "block": "d",
@@ -1940,13 +1834,12 @@
     "boiling_point": null,
     "density": 40.7,
     "electron_configuration": "*[Rn] 5f14 6d6 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Hassium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 109,
     "symbol": "Mt",
-    "name": "Meitnerio",
+    "name": "Meitnerium",
     "group": 9,
     "period": 7,
     "block": "d",
@@ -1958,13 +1851,12 @@
     "boiling_point": null,
     "density": 37.4,
     "electron_configuration": "*[Rn] 5f14 6d7 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Meitnerium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 110,
     "symbol": "Ds",
-    "name": "Darmstadtio",
+    "name": "Darmstadtium",
     "group": 10,
     "period": 7,
     "block": "d",
@@ -1976,13 +1868,12 @@
     "boiling_point": null,
     "density": 34.8,
     "electron_configuration": "*[Rn] 5f14 6d9 7s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Darmstadtium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 111,
     "symbol": "Rg",
-    "name": "Roentgenio",
+    "name": "Roentgenium",
     "group": 11,
     "period": 7,
     "block": "d",
@@ -1994,13 +1885,12 @@
     "boiling_point": null,
     "density": 28.7,
     "electron_configuration": "*[Rn] 5f14 6d10 7s1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Roentgenium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 112,
     "symbol": "Cn",
-    "name": "Copernicio",
+    "name": "Copernicium",
     "group": 12,
     "period": 7,
     "block": "d",
@@ -2012,8 +1902,7 @@
     "boiling_point": 340,
     "density": 14,
     "electron_configuration": "*[Rn] 5f14 6d10 7s2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Copernicium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 113,
@@ -2030,13 +1919,12 @@
     "boiling_point": 1430,
     "density": 16,
     "electron_configuration": "*[Rn] 5f14 6d10 7s2 7p1",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Ununtrium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 114,
     "symbol": "Fl",
-    "name": "Flerovio",
+    "name": "Flerovium",
     "group": 14,
     "period": 7,
     "block": "p",
@@ -2048,13 +1936,12 @@
     "boiling_point": 420,
     "density": 14,
     "electron_configuration": "*[Rn] 5f14 6d10 7s2 7p2",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Flerovium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 115,
     "symbol": "Mc",
-    "name": "Moscovio",
+    "name": "Moscovium",
     "group": 15,
     "period": 7,
     "block": "p",
@@ -2066,13 +1953,12 @@
     "boiling_point": 1400,
     "density": 13.5,
     "electron_configuration": "*[Rn] 5f14 6d10 7s2 7p3",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Ununpentium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 116,
     "symbol": "Lv",
-    "name": "Livermorio",
+    "name": "Livermorium",
     "group": 16,
     "period": 7,
     "block": "p",
@@ -2084,17 +1970,16 @@
     "boiling_point": 1085,
     "density": 12.9,
     "electron_configuration": "*[Rn] 5f14 6d10 7s2 7p4",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Livermorium"
+    "density_unit": "g/cm³"
   },
   {
     "number": 117,
     "symbol": "Ts",
-    "name": "Teneso",
+    "name": "Tennessine",
     "group": 17,
     "period": 7,
     "block": "p",
-    "category": "Halógeno",
+    "category": "Halogen",
     "atomic_mass": 294,
     "phase": "Solid",
     "electronegativity": null,
@@ -2102,13 +1987,12 @@
     "boiling_point": 883,
     "density": 7.17,
     "electron_configuration": "*[Rn] 5f14 6d10 7s2 7p5",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Tennessine"
+    "density_unit": "g/cm³"
   },
   {
     "number": 118,
     "symbol": "Og",
-    "name": "Oganesón",
+    "name": "Organesson",
     "group": 18,
     "period": 7,
     "block": "p",
@@ -2120,7 +2004,6 @@
     "boiling_point": 350,
     "density": 4.95,
     "electron_configuration": "*[Rn] 5f14 6d10 7s2 7p6",
-    "density_unit": "g/cm³",
-    "source_url": "https://en.wikipedia.org/wiki/Oganesson"
+    "density_unit": "g/cm³"
   }
 ]
