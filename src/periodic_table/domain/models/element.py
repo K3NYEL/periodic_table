@@ -1,19 +1,38 @@
 from dataclasses import dataclass
 from enum import Enum
 
-class Category(Enum):
+
+class Category(str, Enum):
     METAL = "Metal"
     NONMETAL = "Nonmetal"
-    METALLOID = "Metalloid"
+    NOT_METAL = "Not metal"
     NOBLE_GAS = "Noble Gas"
-    # ... add others
+    ALKALINE = "Alkaline"
+    ALKALINE_EARTH = "Alkaline earth"
+    METALLOID = "Metalloid"
+    HALOGEN = "Halogen"
+    POST_TRANSITION = "Post-Transition"
+    TRANSITION = "Transition"
+    LANTHANIDE = "Lanthanide"
+    ACTINIDE = "Actinide"
 
-class Phase(Enum):
+    @classmethod
+    def _missing_(cls, value):
+        if isinstance(value, str):
+            return next(
+                (category for category in cls if category.value.casefold() == value.casefold()),
+                None,
+            )
+        return None
+
+
+class Phase(str, Enum):
     SOLID = "Solid"
     LIQUID = "Liquid"
     GAS = "Gas"
 
-@dataclass
+
+@dataclass(frozen=True)
 class Element:
     number: int
     symbol: str
@@ -21,6 +40,16 @@ class Element:
     weight: float
     category: Category
     phase: Phase
-    electronegativity: float
-    melting_point: float
-    # ... other properties
+    electronegativity: float | None
+    melting_point: float | None
+    group: int = 0
+    period: int = 0
+    block: str = ""
+    boiling_point: float | None = None
+    density: float | None = None
+    density_unit: str = ""
+    electron_configuration: str = ""
+
+    @property
+    def atomic_mass(self) -> float:
+        return self.weight
