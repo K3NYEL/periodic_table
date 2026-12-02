@@ -1,37 +1,44 @@
 import flet as ft
 from flet.controls.border import Border
 
-
-_CATEGORY_COLORS = {
-    "Not metal": ft.Colors.GREEN_100,
-    "Noble Gas": ft.Colors.PURPLE_100,
-    "Alkaline": ft.Colors.ORANGE_100,
-    "Alkaline earth": ft.Colors.BLUE_100,
-    "Metalloid": ft.Colors.PINK_100,
-    "Halogen": ft.Colors.TEAL_100,
-    "Post-Transition": ft.Colors.LIME_100,
-    "Transition": ft.Colors.BLUE_GREY_100,
-    "Lanthanide": ft.Colors.PINK_50,
-    "Actinide": ft.Colors.DEEP_ORANGE_100,
-}
+from ..theme import category_color, palette_for
 
 
 class ElementTile(ft.Container):
-    def __init__(self, element, on_click=None, selected: bool = False, size: str = "Normal"):
-        cell_width, cell_height, symbol_size = {
-            "Compacto": (44, 50, 15),
+    def __init__(
+        self,
+        element,
+        on_click=None,
+        selected: bool = False,
+        size: str = "Normal",
+        dark_mode: bool = False,
+        max_width: float | None = None,
+    ):
+        base_width, cell_height, symbol_size = {
+            "Compact": (44, 50, 15),
             "Normal": (52, 58, 18),
-            "Grande": (60, 66, 20),
+            "Large": (60, 66, 20),
         }.get(size, (52, 58, 18))
-        bg = _CATEGORY_COLORS.get(element.category.value, ft.Colors.GREY_200)
+        cell_width = min(base_width, max_width) if max_width is not None else base_width
+        cell_height = max(30, round(cell_width * 1.12))
+        symbol_size = max(8, min(symbol_size, round(cell_width * 0.36)))
+        number_size = max(7, min(10, round(cell_width * 0.18)))
+        name_size = max(5, min(8, round(cell_width * 0.15)))
+        bg = category_color(element.category.value, dark_mode)
+        colors = palette_for(dark_mode)
         super().__init__(
             content=ft.Column(
                 alignment=ft.MainAxisAlignment.CENTER,
                 horizontal_alignment=ft.CrossAxisAlignment.CENTER,
                 controls=[
-                    ft.Text(str(element.number), size=10),
+                    ft.Text(str(element.number), size=number_size),
                     ft.Text(element.symbol, size=symbol_size, weight=ft.FontWeight.BOLD),
-                    ft.Text(element.name, size=8, max_lines=1, overflow=ft.TextOverflow.ELLIPSIS),
+                    ft.Text(
+                        element.name,
+                        size=name_size,
+                        max_lines=1,
+                        overflow=ft.TextOverflow.ELLIPSIS,
+                    ),
                 ],
                 spacing=0,
             ),
@@ -42,7 +49,7 @@ class ElementTile(ft.Container):
             padding=2,
             border=Border.all(
                 2,
-                ft.Colors.BLUE_700 if selected else bg,
+                colors["primary"] if selected else colors["border"],
             ),
             on_click=on_click,
         )

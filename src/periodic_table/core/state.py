@@ -6,6 +6,8 @@ class AppState:
     def __init__(self, page):
         self.page = page
         self.selected_number = 1
+        self.sidebar_expanded = False
+        self.detail_visible = True
         self.favorite_numbers: set[int] = set()
         self.notes: dict[int, str] = {}
         self.compare = CompareService()

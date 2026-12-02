@@ -42,10 +42,10 @@ class QuizService:
 
     def prompt(self) -> str:
         if self.mode == "names":
-            return f"¿Qué elemento tiene el símbolo {self.question.symbol}?"
+            return f"Which element has the symbol {self.question.symbol}?"
         if self.mode == "categories":
-            return f"¿A qué categoría pertenece {self.question.name}?"
-        return f"¿Cuál es el símbolo del elemento {self.question.name}?"
+            return f"Which category does {self.question.name} belong to?"
+        return f"What is the symbol for {self.question.name}?"
 
     def submit(self, answer: str) -> bool:
         if self.answered:

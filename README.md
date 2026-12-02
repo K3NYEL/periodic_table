@@ -1,42 +1,44 @@
-# PeriodicTable
+# Periodic Table
 
-Aplicación de escritorio/web de tabla periódica construida con Python y Flet. La interfaz sigue el documento **Periodic Table – Flet App Architecture**.
+A desktop and web periodic table built with Python and Flet.
 
-## Funcionalidades
+## Features
 
-- Tabla periódica de 118 elementos, organizada por período y grupo, con colores por categoría.
-- Búsqueda por nombre, símbolo, número atómico o propiedad.
-- Panel de selección y detalle del elemento.
-- Comparación de hasta cuatro elementos.
-- Quiz de símbolos, nombres y categorías con puntuación, racha y mejor racha.
-- Favoritos y notas por elemento.
-- Ajustes de tema, unidad de temperatura y tamaño de casilla; colores por categoría.
+- 118 elements arranged by period and group, with category colors.
+- Search by name, symbol, atomic number, category, phase, or block.
+- Element selection with a scrollable properties panel.
+- Collapsible icon sidebar and properties panel, with a responsive table layout that avoids horizontal scrolling.
+- Side-by-side comparison of up to four elements.
+- Symbol, name, and category quizzes with score and streak tracking.
+- Favorites and notes for elements.
+- Light and dark themes, temperature units, and adjustable cell size.
 
-## Navegación
+## Routes
 
-- `/` — tabla periódica, búsqueda y filtros.
-- `/element/{number}` — detalle del elemento por número atómico.
-- `/compare` — comparación de hasta cuatro elementos.
-- `/quiz` — práctica de símbolos, nombres y categorías.
-- `/favorites` — favoritos y notas.
-- `/settings` — tema, temperatura y tamaño de casillas.
+- `/` — periodic table and filters.
+- `/search` — dedicated element search.
+- `/element/{number}` — element details by atomic number.
+- `/compare` — compare up to four elements.
+- `/quiz` — practice symbols, names, and categories.
+- `/favorites` — saved elements and notes.
+- `/settings` — theme, temperature unit, and cell size.
 
-## Requisitos y ejecución
+## Requirements and running
 
-Python 3.10 o superior.
+Python 3.10 or later.
 
 ```bash
 uv sync
 uv run flet run
 ```
 
-Para navegador:
+Run in a browser:
 
 ```bash
 uv run flet run --web
 ```
 
-## Pruebas
+## Tests
 
 ```bash
 uv run pytest
