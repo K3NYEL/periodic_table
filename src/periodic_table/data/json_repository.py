@@ -27,6 +27,7 @@ class JsonElementRepository(ElementRepository):
                 period=item.get("period", 0),
                 block=item.get("block", ""),
                 boiling_point=item.get("boiling_point"),
+                sublimation_point=item.get("sublimation_point"),
                 density=item.get("density"),
                 density_unit=item.get("density_unit", ""),
                 electron_configuration=item.get("electron_configuration", ""),

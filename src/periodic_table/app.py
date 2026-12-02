@@ -4,6 +4,7 @@ from flet.controls.padding import Padding
 from .core.router import AppRouter
 from .core.state import AppState
 from .data.json_repository import JsonElementRepository
+from .data.json_preferences_store import JsonPreferencesStore
 from .services import ElementService, SearchService
 from .services.quiz_service import QuizService
 from .ui.theme import apply_page_theme, category_color, palette_for
@@ -22,13 +23,19 @@ _NAVIGATION = [
 
 
 class PeriodicTableApplication:
-    def __init__(self, page: ft.Page, repository: JsonElementRepository):
+    def __init__(
+        self,
+        page: ft.Page,
+        repository: JsonElementRepository,
+        preferences_store: JsonPreferencesStore | None = None,
+    ):
         self.page = page
         self.repository = repository
         self.elements = ElementService(repository)
         self.search_service = SearchService(repository)
-        self.state = AppState(page)
+        self.state = AppState(page, preferences_store)
         self.colors = palette_for(self.state.dark_mode)
+        apply_page_theme(self.page, self.state.dark_mode)
         self.home_view: HomeView | None = None
         self.router = AppRouter(page)
         for path, _label, _icon in _NAVIGATION:
@@ -170,15 +177,7 @@ class PeriodicTableApplication:
             )
         )
         sidebar_controls = [sidebar_header, ft.Container(height=20)]
-        if expanded:
-            sidebar_controls.append(
-                ft.Text(
-                    "NAVIGATION",
-                    size=10,
-                    weight=ft.FontWeight.BOLD,
-                    color=self.colors["text_secondary"],
-                )
-            )
+
         sidebar_controls.append(ft.Column(spacing=4, controls=destinations))
         sidebar_controls.append(ft.Container(expand=True))
         if expanded:
@@ -227,20 +226,23 @@ class PeriodicTableApplication:
 
     def _toggle_sidebar(self, event) -> None:
         self.state.sidebar_expanded = not self.state.sidebar_expanded
+        self.state.persist()
         self.router.route(self.router.current_route)
 
     def _home(self):
-        self.home_view = HomeView(
+        home_view = HomeView(
             self.page,
             self.elements,
             self.state,
             self.router.navigate,
             self.colors,
         )
+        content = home_view.build()
+        self.home_view = home_view
         return (
-            "Periodic table · 118 elements",
-            "Explore elements and their properties",
-            self.home_view.build(),
+            "Periodic table",
+            "Explore the elements and their properties",
+            content,
         )
 
     def _search(self):
@@ -290,6 +292,13 @@ class PeriodicTableApplication:
                 f"{element.density:g} {element.density_unit}" if element.density is not None else "—",
             ),
         ]
+        if element.sublimation_point is not None:
+            properties.append(
+                (
+                    "Sublimation point",
+                    temperature_text(element.sublimation_point, self.state.temperature_unit),
+                )
+            )
         return ft.Column(
             expand=True,
             scroll=ft.ScrollMode.ALWAYS,
@@ -396,6 +405,16 @@ class PeriodicTableApplication:
                     lambda item: f"{item.density:g} {item.density_unit}" if item.density is not None else "—",
                 ),
             ]
+            if any(item.sublimation_point is not None for item in elements):
+                rows.append(
+                    (
+                        "Sublimation point",
+                        lambda item: temperature_text(
+                            item.sublimation_point,
+                            self.state.temperature_unit,
+                        ),
+                    )
+                )
             columns = []
             for element in elements:
                 columns.append(
@@ -543,8 +562,9 @@ class PeriodicTableApplication:
                     multiline=True,
                     min_lines=1,
                     max_lines=3,
-                    on_change=lambda event, item_number=number: self.state.notes.__setitem__(
-                        item_number, event.control.value or ""
+                    on_change=lambda event, item_number=number: self.state.set_note(
+                        item_number,
+                        event.control.value or "",
                     ),
                 )
                 cards.append(
@@ -679,23 +699,28 @@ class PeriodicTableApplication:
 
     def _toggle_theme(self, event):
         self.state.dark_mode = bool(event.control.value)
+        self.state.persist()
         self.colors = palette_for(self.state.dark_mode)
         apply_page_theme(self.page, self.state.dark_mode)
         self.router.route(self.router.current_route)
 
     def _change_temperature_unit(self, event):
         self.state.temperature_unit = event.control.value or "K"
+        self.state.persist()
         self.router.route("/settings")
 
     def _change_cell_size(self, event):
         self.state.cell_size = event.control.value or "Normal"
+        self.state.persist()
         self.router.navigate("/")
 
 
-def create_app(page: ft.Page):
+def create_app(
+    page: ft.Page,
+    preferences_store: JsonPreferencesStore | None = None,
+):
     repository = JsonElementRepository()
-    apply_page_theme(page, dark_mode=False)
-    application = PeriodicTableApplication(page, repository)
+    application = PeriodicTableApplication(page, repository, preferences_store)
     return {
         "router": application.router,
         "state": application.state,

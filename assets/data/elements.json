@@ -96,8 +96,12 @@
     "atomic_mass": 12.011,
     "phase": "Solid",
     "electronegativity": 2.55,
-    "melting_point": 3915,
-    "boiling_point": 3915,
+    "melting_point": null,
+    "boiling_point": null,
+    "sublimation_point": 4098,
+    "sources": {
+      "sublimation_point": "https://periodic-table.rsc.org/element/6/carbon"
+    },
     "density": 1.821,
     "electron_configuration": "[He] 2s2 2p2",
     "density_unit": "g/cm³"
@@ -143,7 +147,10 @@
     "group": 17,
     "period": 2,
     "block": "p",
-    "category": "Not metal",
+    "category": "Halogen",
+    "sources": {
+      "category": "https://periodic-table.rsc.org/element/9/fluorine"
+    },
     "atomic_mass": 18.9984031636,
     "phase": "Gas",
     "electronegativity": 3.98,
@@ -245,7 +252,7 @@
     "group": 15,
     "period": 3,
     "block": "p",
-    "category": "Not metal",
+    "category": "Halogen",
     "atomic_mass": 30.9737619985,
     "phase": "Solid",
     "electronegativity": 2.19,
@@ -279,7 +286,10 @@
     "group": 17,
     "period": 3,
     "block": "p",
-    "category": "Not metal",
+    "category": "Halogen",
+    "sources": {
+      "category": "https://periodic-table.rsc.org/element/17/chlorine"
+    },
     "atomic_mass": 35.45,
     "phase": "Gas",
     "electronegativity": 3.16,
@@ -585,7 +595,10 @@
     "group": 17,
     "period": 4,
     "block": "p",
-    "category": "Not metal",
+    "category": "Halogen",
+    "sources": {
+      "category": "https://periodic-table.rsc.org/element/35/bromine"
+    },
     "atomic_mass": 79.904,
     "phase": "Liquid",
     "electronegativity": 2.96,
@@ -891,7 +904,10 @@
     "group": 17,
     "period": 5,
     "block": "p",
-    "category": "Not metal",
+    "category": "Halogen",
+    "sources": {
+      "category": "https://periodic-table.rsc.org/element/53/iodine"
+    },
     "atomic_mass": 126.904473,
     "phase": "Solid",
     "electronegativity": 2.66,

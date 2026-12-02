@@ -3,8 +3,6 @@ from enum import Enum
 
 
 class Category(str, Enum):
-    METAL = "Metal"
-    NONMETAL = "Nonmetal"
     NOT_METAL = "Not metal"
     NOBLE_GAS = "Noble Gas"
     ALKALINE = "Alkaline"
@@ -49,6 +47,7 @@ class Element:
     density: float | None = None
     density_unit: str = ""
     electron_configuration: str = ""
+    sublimation_point: float | None = None
 
     @property
     def atomic_mass(self) -> float:

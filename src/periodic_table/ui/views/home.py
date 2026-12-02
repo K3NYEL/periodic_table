@@ -1,6 +1,6 @@
 import flet as ft
 
-from ...domain.models.element import Category, Element
+from ...domain.models.element import Element
 from ...services.element_service import ElementService
 from ..components.elements_title import ElementTile
 from ..theme import COLORS
@@ -8,7 +8,11 @@ from ..theme import COLORS
 
 DETAIL_PANEL_WIDTH = 260
 TABLE_ROW_SPACING = 10
-MIN_TABLE_WIDTH = 478
+MIN_ELEMENT_CELL_WIDTH = 32
+MIN_TABLE_WIDTH = 18 * MIN_ELEMENT_CELL_WIDTH + 17 * 2
+COMPACT_MODE_THRESHOLD = 32
+COMPACT_GRID_CELL_WIDTH = 84
+COMPACT_GRID_SPACING = 8
 
 CATEGORY_LABELS = {
     "Not metal": "Nonmetal",
@@ -58,6 +62,14 @@ class HomeView:
         self.period = "All"
         self.result_count = ft.Text()
         self.grid = ft.Column(spacing=8, scroll=ft.ScrollMode.ALWAYS, expand=True)
+        self.compact_grid = ft.GridView(
+            expand=True,
+            runs_count=1,
+            spacing=COMPACT_GRID_SPACING,
+            run_spacing=COMPACT_GRID_SPACING,
+            child_aspect_ratio=0.92,
+            scroll=ft.ScrollMode.ALWAYS,
+        )
         self.detail = ft.Container(
             width=DETAIL_PANEL_WIDTH,
             padding=18,
@@ -74,9 +86,12 @@ class HomeView:
             ft.DropdownOption(key="All", text="All categories"),
             ft.DropdownOption(key="Favorites", text="Favorites"),
         ]
+        category_values = sorted(
+            {element.category.value for element in self.elements.all()}
+        )
         categories.extend(
-            ft.DropdownOption(key=category.value, text=category_label(category.value))
-            for category in Category
+            ft.DropdownOption(key=category, text=category_label(category))
+            for category in category_values
         )
         self.category_picker = ft.Dropdown(
             value="All",
@@ -186,8 +201,24 @@ class HomeView:
             DETAIL_PANEL_WIDTH + TABLE_ROW_SPACING + MIN_TABLE_WIDTH
         )
 
+    def _table_width(self) -> float:
+        page_width = getattr(self.page, "width", None) or 1200
+        sidebar_width = 228 if self.state.sidebar_expanded else 68
+        table_width = page_width - sidebar_width - 67
+        if self._detail_side_by_side():
+            table_width -= DETAIL_PANEL_WIDTH + TABLE_ROW_SPACING
+        return table_width
+
+    def _compact_mode_enabled(self) -> bool:
+        return self._cell_width() < COMPACT_MODE_THRESHOLD
+
+    def _active_grid(self) -> ft.Control:
+        return self.compact_grid if self._compact_mode_enabled() else self.grid
+
     def _table_controls(self) -> list[ft.Control]:
-        controls: list[ft.Control] = [ft.Container(content=self.grid, expand=True)]
+        controls: list[ft.Control] = [
+            ft.Container(content=self._active_grid(), expand=True)
+        ]
         if self._detail_side_by_side():
             controls.append(self.detail)
         return controls
@@ -208,6 +239,7 @@ class HomeView:
 
     def _toggle_detail_visibility(self, event):
         self.state.detail_visible = not self.state.detail_visible
+        self.state.persist()
         self.detail_toggle.icon = (
             ft.Icons.VISIBILITY_OFF
             if self.state.detail_visible
@@ -299,7 +331,11 @@ class HomeView:
 
     def _refresh_grid(self):
         found = self._filtered()
-        self.result_count.value = f"{len(found)} elements · periodic table"
+        self.result_count.value = (
+            f"{len(found)} elements · compact view by atomic number"
+            if self._compact_mode_enabled()
+            else f"{len(found)} elements · periodic table"
+        )
         found_by_number = {element.number: element for element in found}
         rows = []
         cell_width = self._cell_width()
@@ -348,13 +384,42 @@ class HomeView:
             )
 
         self.grid.controls = rows if found else [ft.Text("No elements found.")]
+        table_width = max(1, self._table_width())
+        self.compact_grid.runs_count = max(
+            1,
+            int(
+                (table_width + COMPACT_GRID_SPACING)
+                // (COMPACT_GRID_CELL_WIDTH + COMPACT_GRID_SPACING)
+            ),
+        )
+        if found:
+            compact_tile_width = max(
+                1,
+                min(
+                    {"Compact": 44, "Normal": 52, "Large": 60}.get(
+                        self.state.cell_size,
+                        52,
+                    ),
+                    (
+                        table_width
+                        - COMPACT_GRID_SPACING * (self.compact_grid.runs_count - 1)
+                    )
+                    / self.compact_grid.runs_count,
+                ),
+            )
+            self.compact_grid.controls = [
+                self._tile(
+                    element,
+                    size=self.state.cell_size,
+                    max_width=compact_tile_width,
+                )
+                for element in found
+            ]
+        else:
+            self.compact_grid.controls = [ft.Text("No elements found.")]
 
     def _cell_width(self) -> float:
-        page_width = getattr(self.page, "width", None) or 1200
-        sidebar_width = 228 if self.state.sidebar_expanded else 68
-        table_width = page_width - sidebar_width - 67
-        if self._detail_side_by_side():
-            table_width -= DETAIL_PANEL_WIDTH + TABLE_ROW_SPACING
+        table_width = self._table_width()
         fit_width = min(
             (table_width - 34) / 18,
             (table_width - 118) / 15,
@@ -365,14 +430,19 @@ class HomeView:
         )
         return max(1, min(base_width, fit_width))
 
-    def _tile(self, element: Element):
+    def _tile(
+        self,
+        element: Element,
+        size: str | None = None,
+        max_width: float | None = None,
+    ):
         return ElementTile(
             element,
             on_click=lambda event, item=element: self._select(item),
             selected=element.number == self.state.selected_number,
-            size=self.state.cell_size,
+            size=size or self.state.cell_size,
             dark_mode=self.state.dark_mode,
-            max_width=self._cell_width(),
+            max_width=max_width if max_width is not None else self._cell_width(),
         )
 
     def _select(self, element: Element):
@@ -408,6 +478,16 @@ class HomeView:
                 ft.Text(f"Electronegativity: {element.electronegativity or '—'}"),
                 ft.Text(f"Melting point: {temperature_text(element.melting_point, self.state.temperature_unit)}"),
                 ft.Text(f"Boiling point: {temperature_text(element.boiling_point, self.state.temperature_unit)}"),
+                *(
+                    [
+                        ft.Text(
+                            "Sublimation point: "
+                            f"{temperature_text(element.sublimation_point, self.state.temperature_unit)}"
+                        )
+                    ]
+                    if element.sublimation_point is not None
+                    else []
+                ),
                 ft.Text(f"Phase: {element.phase.value}"),
                 ft.OutlinedButton(
                     "Remove from favorites" if is_favorite else "Add to favorites",
